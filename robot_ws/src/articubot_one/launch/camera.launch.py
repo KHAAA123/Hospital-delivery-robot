@@ -14,7 +14,7 @@ def generate_launch_description():
                 'image_size': [640, 480],
                 'time_per_frame': [1, 6],
                 'camera_frame_id': 'camera_link_optical',
-                'video_device': '/dev/video0'   # 👉 Thêm dòng này để sử dụng đúng thiết bị
+                'video_device': '/dev/video0'   # select the right camera device
             }]
         ),
 

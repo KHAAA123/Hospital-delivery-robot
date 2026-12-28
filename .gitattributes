@@ -1,0 +1,4 @@
+# Third-party packages, excluded from GitHub's language statistics
+robot_ws/src/diffdrive_arduino/** linguist-vendored
+robot_ws/src/rplidar_ros/** linguist-vendored
+robot_ws/src/serial_motor_demo/** linguist-vendored

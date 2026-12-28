@@ -4,8 +4,12 @@
   <name>articubot_one</name>
   <version>0.0.0</version>
   <description>Main package of the hospital delivery robot: URDF, launch files, Nav2/SLAM configuration and docking nodes (based on the articubot_one template by Josh Newans).</description>
-  <maintainer email="my_email@email.com">Josh Newans</maintainer>
-  <license>TODO: License declaration</license>
+  <maintainer email="154750478+KHAAA123@users.noreply.github.com">Le Hoang Kha</maintainer>
+  <!-- MIT covers the code written for this project. The original template files are by Josh Newans. -->
+  <license>MIT</license>
+
+  <url type="repository">https://github.com/KHAAA123/Hospital-delivery-robot</url>
+  <author>Josh Newans (articubot_one template)</author>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 

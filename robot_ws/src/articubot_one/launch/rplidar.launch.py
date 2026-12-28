@@ -10,11 +10,11 @@ def generate_launch_description():
             output='screen',
             parameters=[{
                'serial_port': '/dev/ttyUSB1',
-                'serial_baudrate': 115200,  # tốc độ chuẩn cho RPLIDAR A1
+                'serial_baudrate': 115200,  # standard rate for the RPLIDAR A1
                 'frame_id': 'laser_frame',
                 'inverted': False,
                 'flip_x_axis': True,
-	                'angle_compensate': True,    # nên bật cho dữ liệu quét đều hơn
+	                'angle_compensate': True,    # gives more even scans
                 'channel_type': 'serial'
             }]
         ),
